@@ -24,4 +24,3 @@
 
 
 
-### Apaixonado por tecnologia ❤
