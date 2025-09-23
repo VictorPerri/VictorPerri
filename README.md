@@ -1,7 +1,6 @@
-![Header](https://github.com/user-attachments/assets/ec6759d0-31d4-4b34-9fc4-9409bbc3ff08)
+![Header](https://github.com/user-attachments/assets/51dae82e-f94b-41e8-aa7e-785c6388f67f)
 
 ## Olá! sou o Victor Perri 👋
-
 
 <p align="center">
   <a href="www.linkedin.com/in/victor-perri">
