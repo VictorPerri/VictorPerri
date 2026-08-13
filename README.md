@@ -20,6 +20,3 @@
     <img src="https://skillicons.dev/icons?i=windows,kali,linux,arduino,python,cs,html,css,bootstrap" />
   </a>
 </p>
-
-
-
