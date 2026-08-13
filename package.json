@@ -1,0 +1,14 @@
+{
+  "name": "victorperri-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tooling for developing the GitHub profile README",
+  "scripts": {
+    "lint": "markdownlint \"*.md\"",
+    "lint:fix": "markdownlint --fix \"*.md\"",
+    "preview": "grip 0.0.0.0:6419"
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.45.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VictorPerri profile README",
+  "install": "npm ci && pip install --user --upgrade grip",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": "python3 -m grip 0.0.0.0:6419"
+    }
+  ],
+  "ports": [6419]
+}
